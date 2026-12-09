@@ -6,7 +6,7 @@ body {
   color: #222;
 }
 header {
-  background: #cccfda;
+  background: #dfdfdf;
   color: black;
   padding: 16px;
 }
@@ -21,8 +21,8 @@ main {
 }
 footer {
   text-align: center;
-  background-color: #adadad;
-  color: rgb(82, 82, 82);
+  background-color: #cfcfcf;
+  color: rgb(112, 112, 112);
   padding: 16px;
 }
  
