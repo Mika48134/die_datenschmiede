@@ -1,13 +1,13 @@
 /* Gemeinsames Aussehen für alle Seiten */
 body {
-  font-family: system-ui, sans-serif;
+  font-family: system-ui, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   margin: 0;
   line-height: 1.5;
   color: #222;
 }
 header {
-  background: #2f5bea;
-  color: white;
+  background: #cccfda;
+  color: black;
   padding: 16px;
 }
 nav a {
@@ -21,6 +21,8 @@ main {
 }
 footer {
   text-align: center;
-  color: #666;
+  background-color: #adadad;
+  color: rgb(82, 82, 82);
   padding: 16px;
 }
+ 
